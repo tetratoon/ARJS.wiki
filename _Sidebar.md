@@ -1,3 +1,3 @@
 this is my sidebar
 
-[[test|Link]]
+[[Link|test]]
