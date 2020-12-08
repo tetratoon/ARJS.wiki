@@ -1,3 +1,5 @@
-this is my sidebar
+Links zu den Projekten
 
-[[Link|test]]
+erster Versuch mit AR.js:
+
+[[https://tetratoon.github.io/ARJS/|https://tetratoon.github.io/ARJS/]]
